@@ -246,6 +246,7 @@ do
 		icons = { mappings = vim.g.have_nerd_font },
 		spec = {
 			{ "<leader>s", group = "[S]earch", mode = { "n", "v" } },
+			{ "<leader>a", group = "[A]I / Copilot" },
 			{ "<leader>t", group = "[T]oggle" },
 			{ "<leader>h", group = "Git [H]unk", mode = { "n", "v" } },
 			{ "gr", group = "LSP Actions", mode = { "n" } },
@@ -776,7 +777,8 @@ do
 	require("kickstart.plugins.auto-save")
 	require("kickstart.plugins.autopairs")
 	require("kickstart.plugins.undo-tree")
-	require("kickstart.plugins.codium")
+	require("kickstart.plugins.copilot")
+	require("kickstart.plugins.copilot-chat")
 	require("kickstart.plugins.sql")
 	require("kickstart.plugins.themes")
 	require("kickstart.plugins.render-markdown")
