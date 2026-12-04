@@ -6,6 +6,11 @@ vim.pack.add { 'https://github.com/github/copilot.vim' }
 -- Disable Copilot's default <Tab> mapping so it doesn't clash with anything
 vim.g.copilot_no_tab_map = true
 
+-- Use the language server bundled with the plugin instead of `npx`.
+-- The default `npx` path spends ~5 seconds resolving/downloading the latest
+-- server on every Neovim start, which delays the first suggestion badly.
+vim.g.copilot_npx_command = 0
+
 -- 2. Inline completion keymaps
 -- copilot.vim exposes Vim functions (fn['copilot#...']), so we map them here.
 
